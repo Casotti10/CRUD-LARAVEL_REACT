@@ -1,5 +1,6 @@
 import { Head, Link, usePage } from '@inertiajs/react';
 import { Boxes, PackageSearch, ShieldCheck } from 'lucide-react';
+import AlternarTema from '@/components/alternar-tema';
 import AppLogoIcon from '@/components/app-logo-icon';
 import { Button } from '@/components/ui/button';
 import { dashboard, login, register } from '@/routes';
@@ -19,7 +20,8 @@ export default function Welcome() {
                         <span className="text-lg font-semibold">{name}</span>
                     </div>
 
-                    <nav className="flex gap-2">
+                    <nav className="flex items-center gap-2">
+                        <AlternarTema />
                         {auth.user ? (
                             <Button asChild>
                                 <Link href={dashboard()}>Ir para o painel</Link>
