@@ -1,3 +1,4 @@
+import AlternarTema from '@/components/alternar-tema';
 import { Breadcrumbs } from '@/components/breadcrumbs';
 import { SidebarTrigger } from '@/components/ui/sidebar';
 import type { BreadcrumbItem as BreadcrumbItemType } from '@/types';
@@ -12,6 +13,11 @@ export function AppSidebarHeader({
             <div className="flex items-center gap-2">
                 <SidebarTrigger className="-ml-1" />
                 <Breadcrumbs breadcrumbs={breadcrumbs} />
+            </div>
+
+            {/* ml-auto empurra o botão para a direita da barra */}
+            <div className="ml-auto">
+                <AlternarTema />
             </div>
         </header>
     );
