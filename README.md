@@ -1,4 +1,4 @@
-# mysql-gestor — Gestor de Produtos
+# lucas-crud — Gestor de Produtos
 
 Sistema de gerenciamento de produtos de uma pequena loja: cadastro, busca, edição, exclusão e controle de estoque.
 Projeto de estudo feito com **Laravel 13 + React 19 (Inertia.js) + Tailwind CSS 4 + MySQL 8.4**.
