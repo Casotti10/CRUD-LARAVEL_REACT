@@ -13,7 +13,8 @@ class ProdutoFactory extends Factory
     public function definition(): array
     {
         return [
-            'nome' => ucfirst(fake()->words(3, true)),
+            // sentence(3, false) devolve sempre texto, já com maiúscula: "Lorem ipsum dolor." (o rtrim tira o ponto)
+            'nome' => rtrim(fake()->sentence(3, false), '.'),
             'sku' => strtoupper(fake()->unique()->bothify('???-####')),
             'descricao' => fake()->optional()->sentence(),
             'preco' => fake()->randomFloat(2, 1, 500),
