@@ -1,4 +1,5 @@
 import { Link, usePage } from '@inertiajs/react';
+import AlternarTema from '@/components/alternar-tema';
 import AppLogoIcon from '@/components/app-logo-icon';
 import { home } from '@/routes';
 import type { AuthLayoutProps } from '@/types';
@@ -13,6 +14,11 @@ export default function AuthLoginLayout({
 
     return (
         <div className="relative min-h-svh overflow-hidden bg-emerald-50 dark:bg-neutral-900">
+            {/* Botão de tema no canto superior direito (z-10: fica por cima do resto da tela) */}
+            <div className="absolute top-4 right-4 z-10">
+                <AlternarTema />
+            </div>
+
             {/* Círculos decorativos do fundo (não recebem clique) */}
             <div className="pointer-events-none absolute -top-64 -right-64 size-[900px] rounded-full bg-emerald-100/70 dark:bg-emerald-950/30" />
             <div className="pointer-events-none absolute -top-40 -right-40 size-[600px] rounded-full bg-emerald-200/40 dark:bg-emerald-900/20" />

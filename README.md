@@ -11,7 +11,7 @@ Projeto de estudo feito com **Laravel 13 + React 19 (Inertia.js) + Tailwind CSS 
 - Busca por nome, filtro por categoria e paginação (10 por página)
 - Validação no servidor com mensagens em português, erros abaixo de cada campo
 - Mensagens de sucesso (toast), botões com estado de carregamento
-- Layout responsivo (tabela no computador, cards no celular) e tema claro/escuro
+- Layout responsivo (tabela no computador, cards no celular) e botão para alternar tema claro/escuro
 
 ## Tecnologias
 
