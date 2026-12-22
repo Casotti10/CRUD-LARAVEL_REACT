@@ -38,7 +38,11 @@ export default function AuthLoginLayout({
                         num só lugar.
                     </p>
 
-                    <IlustracaoPrateleira />
+                    <img
+                        src="/images/login.png"
+                        alt=""
+                        className="w-full max-w-md rounded-2xl object-cover"
+                    />
 
                     <p className="text-xs text-neutral-500">
                         © {new Date().getFullYear()} {name} — projeto de estudo
@@ -67,108 +71,5 @@ export default function AuthLoginLayout({
                 </section>
             </div>
         </div>
-    );
-}
-
-// Desenho simples feito com retângulos: uma prateleira com caixas
-function IlustracaoPrateleira() {
-    return (
-        <svg
-            viewBox="0 0 400 200"
-            className="w-full max-w-md text-emerald-600 dark:text-emerald-400"
-            aria-hidden="true"
-        >
-            {/* prateleiras */}
-            <rect
-                x="20"
-                y="90"
-                width="360"
-                height="8"
-                rx="4"
-                className="fill-neutral-300 dark:fill-neutral-700"
-            />
-            <rect
-                x="20"
-                y="180"
-                width="360"
-                height="8"
-                rx="4"
-                className="fill-neutral-300 dark:fill-neutral-700"
-            />
-
-            {/* caixas de cima */}
-            <rect
-                x="40"
-                y="40"
-                width="60"
-                height="50"
-                rx="6"
-                fill="currentColor"
-            />
-            <rect
-                x="110"
-                y="55"
-                width="45"
-                height="35"
-                rx="6"
-                fill="currentColor"
-                opacity="0.6"
-            />
-            <rect
-                x="165"
-                y="30"
-                width="70"
-                height="60"
-                rx="6"
-                fill="currentColor"
-                opacity="0.35"
-            />
-            <rect
-                x="290"
-                y="50"
-                width="55"
-                height="40"
-                rx="6"
-                fill="currentColor"
-                opacity="0.8"
-            />
-
-            {/* caixas de baixo */}
-            <rect
-                x="60"
-                y="125"
-                width="80"
-                height="55"
-                rx="6"
-                fill="currentColor"
-                opacity="0.45"
-            />
-            <rect
-                x="150"
-                y="140"
-                width="50"
-                height="40"
-                rx="6"
-                fill="currentColor"
-            />
-            <rect
-                x="250"
-                y="115"
-                width="65"
-                height="65"
-                rx="6"
-                fill="currentColor"
-                opacity="0.7"
-            />
-            <rect
-                x="325"
-                y="145"
-                width="40"
-                height="35"
-                rx="6"
-                fill="currentColor"
-                opacity="0.3"
-            />
-        </svg>
     );
 }
